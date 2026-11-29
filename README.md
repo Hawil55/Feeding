@@ -8,6 +8,8 @@ A computer vision pipeline designed to quantify feeding behavior in aquaculture.
 **Priority Zones:** Supports instant pellet validation if feed enters through a specific "Drop Zone" at the top of the frame.
 **Automated Reporting:** Generates an annotated video and a CSV log for every processed file.
 
+Read the original paper here: (will be uploaded)
+
 ## 🛠️ Installation & Setup
 Clone the repository
 
